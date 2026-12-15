@@ -83,7 +83,7 @@
       .col-sm-12.col-lg-7
         .d-flex.align-items-center
           img.w-card-icon(src="@/assets/curso/Tema1/icono.svg")
-          h3.bg1.py-2.w-card-text.text-white Metodología – convenciones
+          h3.bg1.py-2.w-card-text.text-white Metodología - convenciones
 
     .row.justify-content-center.mb-3(data-aos='fade-right')
       .col-lg-4.mb-3
